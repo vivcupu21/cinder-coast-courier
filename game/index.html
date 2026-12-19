@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Coast Courier — a sunset parcel flight</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Cinder Coast Courier flight game canvas"></canvas>
+  <section id="brief" aria-label="Flight briefing">
+    <p class="kicker">EMBER ARCHIPELAGO AIR POST</p>
+    <h1>Cinder Coast<br>Courier</h1>
+    <p class="lede">Lift off from Lantern Field, thread six glowing parcel rings over the volcanic islands, then bring the little mail plane home before the fuel lamp wins.</p>
+    <div class="controls">
+      <span><b>W / S</b> throttle</span><span><b>Mouse</b> steer</span>
+      <span><b>A D ← →</b> bank</span><span><b>↑ ↓</b> pitch</span>
+      <span><b>C</b> cockpit</span><span><b>P</b> pause</span><span><b>R</b> restart</span>
+    </div>
+    <button id="launch" type="button">Start engine &amp; fly</button>
+    <p class="fine">Offline static game · keyboard + mouse · no downloads, no network</p>
+  </section>
+  <div id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
